@@ -1,0 +1,3 @@
+# Skills that sync.sh never copies into this repo (it is public).
+# One skill folder name per line. Anything ending in -for-veer is skipped too.
+email-triage
